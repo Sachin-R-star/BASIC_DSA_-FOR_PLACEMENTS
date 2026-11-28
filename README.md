@@ -33,6 +33,14 @@ Organized strictly by difficulty level under `GFG_Solved_Problems/`:
 
 ---
 
+### 3. 🎯 Campus Placement & TCS NQT Aptitude (Hinglish Notes & Solved Questions)
+Comprehensive, step-by-step topic-wise concept notes, shortcut tricks, and solved questions in conversational Hinglish:
+- **[Playlist 1: TCS NQT 2026 Aptitude & Reasoning (GeeksforGeeks)](./Playlist_1_TCS_NQT_2026_GeeksforGeeks/)** — 12 Chapters covering Time & Work, TSD, Percentage, Ratios, Profit & Loss, SI/CI, Number System, Mensuration, Clock & Calendar, Series, Blood Relations, and Non-Verbal Reasoning.
+- **[Playlist 2: Complete Placement Aptitude (Mera Placement Hoga)](./Playlist_2_Aptitude_Placement_MeraPlacementHoga/)** — 24 Chapters covering Speed Maths, Divisibility, P&C, Probability, Mixtures, Statistics, Ages, Partnership, Game-Based Aptitude, and Placement Strategy.
+- **[Master Aptitude Index & Cheat Sheet](./Aptitude_README.md)** — Master navigation, formula cheat sheets, and exam pattern roadmap.
+
+---
+
 ## 💡 Every Problem Solution Includes
 Each `.cpp` file is structured with:
 1. **Problem Description & Constraints:** Clear understanding in Hinglish/English.
