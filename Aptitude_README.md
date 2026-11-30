@@ -1,5 +1,10 @@
 # 🎯 TCS NQT 2026 & Campus Placement Aptitude Preparation Hub
 
+> 📥 **Quick PDF Downloads for Playlist 1 (GeeksforGeeks):**
+> - 📄 **[TCS NQT Playlist 1 - 1-Page Master Cheat Sheet PDF](./TCS_NQT_Playlist_1_One_Page_CheatSheet.pdf)** *(All 12 Units on 1 single landscape page)*
+> - 📚 **[TCS NQT Playlist 1 - Complete Notes PDF](./TCS_NQT_Playlist_1_Complete_Notes.pdf)** *(40-page comprehensive book with all concepts & solved questions)*
+
+
 > **Comprehensive Hinglish Concept Notes, Formulas, Tricks & Step-by-Step Solved Questions**
 > Covers both complete YouTube playlists from **GeeksforGeeks** and **Mera Placement Hoga**.
 
