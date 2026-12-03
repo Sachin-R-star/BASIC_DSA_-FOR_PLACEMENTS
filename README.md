@@ -46,6 +46,12 @@ Comprehensive, step-by-step topic-wise concept notes, shortcut tricks, and solve
 
 ---
 
+### 4. 🐍 Python Full Course Playlist (Jenny's Lectures CS IT — All 126 Lectures)
+- **[Playlist 3: Python Full Course (126 Lectures, 48 Python Files + Exercises & 11 Projects)](./Playlist_3_Python_Full_Course_Jennys_Lectures/)** — Complete Python interview & placement preparation with brief Hinglish explanations in comments and runnable code covering Basics, Operators, Conditionals, Lists/Tuples/Sets/Dicts, Loops, Functions, OOP, MRO/C3 Linearization, File Handling, Modules/Packages, Dunder Methods, and Turtle Graphics.
+- **[Playlist 3 Master Index](./Playlist_3_Python_Full_Course_Jennys_Lectures/README.md)** — Complete 126-lecture syllabus mapping and commands.
+
+---
+
 ## 💡 Every Problem Solution Includes
 Each `.cpp` file is structured with:
 1. **Problem Description & Constraints:** Clear understanding in Hinglish/English.
